@@ -1,27 +1,20 @@
 {
-  "lastSync": "2026-12-07T03:13:14.134Z",
+  "lastSync": "2026-12-07T03:58:18.830Z",
   "mode": "incremental",
   "sources": {
     "douyin-like": {
       "count": 717,
       "ok": true,
-      "added": 717,
-      "removed": 0,
-      "incremental": false
+      "added": 0,
+      "removed": null,
+      "incremental": true
     },
     "douyin-collect": {
       "count": 444,
       "ok": true,
-      "added": 444,
-      "removed": 0,
-      "incremental": false
-    },
-    "xiaoheihe-collect": {
-      "count": 29,
-      "ok": true,
       "added": 0,
-      "removed": 0,
-      "incremental": false
+      "removed": null,
+      "incremental": true
     }
   },
   "ok": true
