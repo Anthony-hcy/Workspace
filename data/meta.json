@@ -1,24 +1,28 @@
 {
-  "lastSync": "2026-12-17T03:00:40.881Z",
+  "lastSync": "2026-12-18T01:56:35.205Z",
   "mode": "incremental",
   "sources": {
     "douyin-like": {
-      "count": 0,
-      "ok": false,
-      "error": "找不到「抖音-点赞」Tab —— 抖音页面可能已改版，或 Cookie 未生效"
+      "count": 776,
+      "ok": true,
+      "added": 141,
+      "removed": null,
+      "incremental": true
     },
     "douyin-collect": {
-      "count": 0,
-      "ok": false,
-      "error": "找不到「抖音-收藏」Tab —— 抖音页面可能已改版，或 Cookie 未生效"
+      "count": 455,
+      "ok": true,
+      "added": 13,
+      "removed": null,
+      "incremental": true
     },
     "xiaoheihe-collect": {
-      "count": 30,
+      "count": 32,
       "ok": true,
-      "added": 0,
+      "added": 2,
       "removed": 0,
       "incremental": false
     }
   },
-  "ok": false
+  "ok": true
 }
