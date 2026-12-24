@@ -1,16 +1,16 @@
 {
-  "lastSync": "2026-12-23T03:03:22.448Z",
+  "lastSync": "2026-12-24T03:00:53.296Z",
   "mode": "incremental",
   "sources": {
     "douyin-like": {
       "count": 785,
       "ok": true,
-      "added": 5,
+      "added": 0,
       "removed": null,
       "incremental": true
     },
     "douyin-collect": {
-      "count": 449,
+      "count": 450,
       "ok": true,
       "added": 1,
       "removed": null,
